@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributions // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="eye-dock">
+        <div class="eye-wrapper">
+            <div class="eye-shape">
+                <svg class="eye-scene" viewBox="0 0 240 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <clipPath id="eyeClip">
+                            <path id="eyeClipShape" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                        </clipPath>
+                    </defs>
+
+                    <path id="eyeFill" class="eye-fill" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+
+                    <g clip-path="url(#eyeClip)">
+                        <circle id="iris" class="iris-svg" cx="120" cy="65" r="30"></circle>
+                        <circle id="pupil" class="pupil-svg" cx="120" cy="65" r="14"></circle>
+                        <circle id="highlight" class="highlight-svg" cx="110" cy="55" r="5"></circle>
+                    </g>
+
+                    <path id="lidTop" class="lid-top" d="M0,65 Q120,155 240,65"></path>
+                    <path id="lidBottom" class="lid-bottom" d="M0,65 Q120,-25 240,65"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="distributions-title">
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">delivery node</div>
+                        <h1 id="distributions-title" class="section-heading__title section-glitch" data-text="distributions">
+                            distributions
+                        </h1>
+                        <p class="section-heading__sub">
+                            public builds of self-made tools, helpers and portable utilities prepared for friends, testing and quick deployment
+                        </p>
+                    </div>
+
+                    <div class="node-page__panel">
+                        <div class="node-page__row">
+                            <div class="node-page__label">channel</div>
+                            <div class="node-page__value">public delivery / manual updates</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">formats</div>
+                            <div class="node-page__value">zip / portable builds / packaged artifacts</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">access</div>
+                            <div class="node-page__value">friends / testers / direct links</div>
+                        </div>
+                    </div>
+
+                    <div class="nodes-grid" style="margin-top: 18px;">
+                        <article class="node-card">
+                            <div class="node-card__header">
+                                <span class="node-card__status is-active"></span>
+                                <span class="node-card__label">active build</span>
+                            </div>
+                            <h3 class="node-card__title">IRIS desktop build</h3>
+                            <p class="node-card__text">
+                                Portable desktop build of the assistant for local testing and friend distribution.
+                            </p>
+                            <div class="node-card__badges">
+                                <span class="node-badge node-badge--ok">windows</span>
+                                <span class="node-badge node-badge--accent">portable</span>
+                                <span class="node-badge node-badge--fresh">latest</span>
+                            </div>
+                            <div class="node-card__meta">version: v0.1.x / format: zip / status: testing-ready</div>
+                            <div class="node-page__actions">
+                                <a class="btn" href="#">download build</a>
+                            </div>
+                        </article>
+
+                        <article class="node-card">
+                            <div class="node-card__header">
+                                <span class="node-card__status is-stable"></span>
+                                <span class="node-card__label">stable utility</span>
+                            </div>
+                            <h3 class="node-card__title">Site helper</h3>
+                            <p class="node-card__text">
+                                Companion utility for local services, status feed and small integration tasks around the site.
+                            </p>
+                            <div class="node-card__badges">
+                                <span class="node-badge node-badge--ok">windows</span>
+                                <span class="node-badge node-badge--neutral">zip</span>
+                                <span class="node-badge node-badge--recent">manual notes</span>
+                            </div>
+                            <div class="node-card__meta">version: v0.1.x / format: zip / role: helper</div>
+                            <div class="node-page__actions">
+                                <a class="btn" href="#">download build</a>
+                            </div>
+                        </article>
+
+                        <article class="node-card">
+                            <div class="node-card__header">
+                                <span class="node-card__status is-dev"></span>
+                                <span class="node-card__label">experimental</span>
+                            </div>
+                            <h3 class="node-card__title">Tool bundle</h3>
+                            <p class="node-card__text">
+                                Mixed experimental pack with fresh utilities and unstable builds for trusted testers.
+                            </p>
+                            <div class="node-card__badges">
+                                <span class="node-badge node-badge--warn">nightly</span>
+                                <span class="node-badge node-badge--danger">unstable</span>
+                                <span class="node-badge node-badge--accent">bundle</span>
+                            </div>
+                            <div class="node-card__meta">version: nightly / format: zip / notes: may change without notice</div>
+                            <div class="node-page__actions">
+                                <a class="btn" href="#">download pack</a>
+                            </div>
+                        </article>
+
+                        <article class="node-card">
+                            <div class="node-card__header">
+                                <span class="node-card__status is-online"></span>
+                                <span class="node-card__label">return route</span>
+                            </div>
+                            <h3 class="node-card__title">Back to resource node</h3>
+                            <p class="node-card__text">
+                                Return to the main page and switch to other active nodes, systems and archive routes.
+                            </p>
+                            <div class="node-card__meta">route: main index / role: navigation</div>
+                            <div class="node-page__actions">
+                                <a class="btn" href="../index.html">return</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="glitch-overlay" aria-hidden="true"></div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/eye.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

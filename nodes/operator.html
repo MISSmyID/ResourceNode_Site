@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body class="page-operator">
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="operator-title">
+                <div class="eye-dock">
+                    <div class="eye-wrapper">
+                        <div class="eye-shape">
+                            <svg class="eye-scene" viewBox="0 0 240 130" preserveAspectRatio="none" aria-hidden="true">
+                                <defs>
+                                    <clipPath id="eyeClip">
+                                        <path id="eyeClipShape" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                                    </clipPath>
+                                </defs>
+                                <path id="eyeFill" class="eye-fill" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                                <g clip-path="url(#eyeClip)">
+                                    <circle id="iris" class="iris-svg" cx="120" cy="65" r="30"></circle>
+                                    <circle id="pupil" class="pupil-svg" cx="120" cy="65" r="14"></circle>
+                                    <circle id="highlight" class="highlight-svg" cx="110" cy="55" r="5"></circle>
+                                </g>
+                                <path id="lidTop" class="lid-top" d="M0,65 Q120,155 240,65"></path>
+                                <path id="lidBottom" class="lid-bottom" d="M0,65 Q120,-25 240,65"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+                    <div class="section-heading">
+                        
+                        <div class="section-heading__eyebrow">system operator</div>
+                        <h1 id="operator-title" class="section-heading__title section-glitch" data-text="operator">
+                            Operator: MIMISSID
+                        </h1>
+                        <p class="section-heading__sub">
+                            profile, current directions and linked project domains behind this resource node
+                        </p>
+                        <div class="operator-core">
+                            <div class="operator-core__line">STATUS: ACTIVE</div>
+                            <div class="operator-core__line">ROLE: SYSTEM ARCHITECT</div>
+                        </div>
+                    </div>
+
+                    <div class="node-page__panel operator-summary">
+                        <div class="node-page__row">
+                            <div class="node-page__label">about</div>
+                            <div class="node-page__value">
+                                Independent developer working across game systems, personal tools,
+                                self-hosted infrastructure and experimental interfaces.
+
+                                I am most interested in systems that are not only functional,
+                                but expressive — projects where logic, interaction and atmosphere
+                                feel like parts of the same structure.
+
+                                This node is the personal origin point behind the network.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="node-page__panel">
+                        <div class="node-page__row">
+                            <div class="node-page__label">notes</div>
+                            <div class="node-page__value">
+                                This node represents the origin point of the system.
+
+                                Not just a profile — but a control layer behind the structure:
+                                where ideas are tested, systems are built, and interactions are shaped.
+
+                                Everything connected to this network originates here.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="operator-signal" id="operatorSignal">
+                        <div class="operator-signal__title">signal</div>
+                        <div class="operator-signal__content">
+                            building systems that feel alive<br>
+                            exploring interaction beyond UI<br>
+                            turning ideas into playable logic
+                        </div>
+                    </div>
+
+                    <div class="node-page__actions">
+                        <a class="btn" href="../index.html">return</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="glitch-overlay" aria-hidden="true"></div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/eye.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

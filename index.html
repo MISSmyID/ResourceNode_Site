@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MIMISSID // Resource Node</title>
+
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+    <div class="eye-dock">
+        <div class="eye-wrapper">
+            <div class="eye-shape">
+                <svg class="eye-scene" viewBox="0 0 240 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <clipPath id="eyeClip">
+                            <path id="eyeClipShape" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                        </clipPath>
+                    </defs>
+
+                    <path id="eyeFill" class="eye-fill" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+
+                    <g clip-path="url(#eyeClip)">
+                        <circle id="iris" class="iris-svg" cx="120" cy="65" r="30"></circle>
+                        <circle id="pupil" class="pupil-svg" cx="120" cy="65" r="14"></circle>
+                        <circle id="highlight" class="highlight-svg" cx="110" cy="55" r="5"></circle>
+                    </g>
+
+                    <path id="lidTop" class="lid-top" d="M0,65 Q120,155 240,65"></path>
+                    <path id="lidBottom" class="lid-bottom" d="M0,65 Q120,-25 240,65"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="hero" aria-label="MIMISSID resource node">
+                <div class="hero__inner container">
+                    <h1 class="hero__title glitch" data-text="MIMISSID RESOURCE NODE">MIMISSID RESOURCE NODE</h1>
+                    <p class="hero__sub sub">status: online</p>
+                </div>
+            </section>
+            <section class="nodes-section" aria-labelledby="active-nodes-title">
+                <div class="nodes-crt"></div>
+                    <div class="container">
+                        <div class="section-heading section-heading--with-chip">
+                            <div class="section-heading__main">
+                                <div class="section-heading__eyebrow">archive access</div>
+                                <h2 id="active-nodes-title" class="section-heading__title section-glitch" data-text="active nodes">active nodes</h2>
+                                <p class="section-heading__sub">
+                                    core systems, experiments and live services connected to this archive node
+                                </p>
+                            </div>
+
+                            <a id="logout-btn" class="section-chip section-chip--logout" href="https://auth.mimissid.ru/logout" hidden>
+                                logout
+                            </a>
+                        </div>
+                    <div class="card-scroller">
+                        <div class="nodes-grid nodes-grid--scroll nodes-grid--stacks">
+                            <div class="node-stack">
+                                <a class="node-card node-card--link node-card--nuc" href="nodes/nuc.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-online"></span>
+                                        <span class="node-card__label">online</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="NUC Node">NUC Node</h3>
+                                    <p class="node-card__text">
+                                        Small Intel NUC running as a personal server node for hosting and experiments.
+                                    </p>
+                                    <div class="node-card__meta">role: server / archive / services</div>
+                                </a>
+
+                                <a class="node-card node-card--link" href="/archive">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-stable"></span>
+                                        <span class="node-card__label">stable</span>
+                                        <span class="node-card__label node-card__label--private">
+                                            <span class="node-card__dot node-card__dot--private"></span>
+                                            private
+                                        </span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="Resource Archive">Resource Archive</h3>
+                                    <p class="node-card__text">
+                                        project backups, legacy builds, packaged artifacts and preserved development snapshots
+                                    </p>
+                                    <div class="node-card__meta">role: files / builds / delivery</div>
+                                </a>
+                            </div>
+
+                            <div class="node-stack">
+                                <a class="node-card node-card--link node-card--downloads" href="nodes/distributions.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-stable"></span>
+                                        <span class="node-card__label">public builds</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="Distributions">Distributions</h3>
+                                    <p class="node-card__text">
+                                        downloadable builds of custom tools, helpers and portable utilities prepared for friends and testers
+                                    </p>
+                                    <div class="node-card__meta">role: downloads / releases / delivery</div>
+                                </a>
+
+                                <a class="node-card node-card--link" href="nodes/iris.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-active"></span>
+                                        <span class="node-card__label">active</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="IRIS">IRIS</h3>
+                                    <p class="node-card__text">
+                                        Personal assistant project focused on local systems, voice interaction and tooling.
+                                    </p>
+                                    <div class="node-card__meta">role: assistant / automation / interface</div>
+                                </a>
+                            </div>
+
+                            <div class="node-stack">
+                                <a class="node-card node-card--link" href="nodes/minecraft.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-dev"></span>
+                                        <span class="node-card__label">in development</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="Minecraft Systems">Minecraft Systems</h3>
+                                    <p class="node-card__text">
+                                        plugins, resource packs, gameplay systems and experimental server-side artifacts
+                                    </p>
+                                    <div class="node-card__meta">role: gameplay / plugins / design</div>
+                                </a>
+
+                                <a class="node-card node-card--link" href="nodes/lab.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-dev"></span>
+                                        <span class="node-card__label">experimental</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="Lab">Lab</h3>
+                                    <p class="node-card__text">
+                                        experimental systems, concept work, unstable prototypes and active technical research
+                                    </p>
+                                    <div class="node-card__meta">role: prototypes / concepts / experiments</div>
+                                </a>
+                            </div>
+
+                            <div class="node-stack">
+                                <a class="node-card node-card--link" href="nodes/operator.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-active"></span>
+                                        <span class="node-card__label">operator</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="Operator">Operator</h3>
+                                    <p class="node-card__text">
+                                        profile, current directions, core interests and linked project domains behind this node
+                                    </p>
+                                    <div class="node-card__meta">role: identity / profile / authorship</div>
+                                </a>
+
+                                <a class="node-card node-card--link" href="nodes/feedback.html">
+                                    <div class="node-card__header">
+                                        <span class="node-card__status is-online"></span>
+                                        <span class="node-card__label">feedback route</span>
+                                    </div>
+                                    <h3 class="node-card__title section-glitch" data-text="Feedback">Feedback</h3>
+                                    <p class="node-card__text">
+                                        contact route for questions, feedback, collaboration and signal exchange
+                                    </p>
+                                    <div class="node-card__meta">role: contact / uplink / communication</div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="status-section" aria-labelledby="system-status-title">
+                <div class="status-crt"></div>
+
+                <div class="container">
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">system</div>
+                        <h2 id="system-status-title" class="section-heading__title section-glitch" data-text="status">
+                            status
+                        </h2>
+                        <p class="section-heading__sub">
+                            current state of the node and connected subsystems
+                        </p>
+                    </div>
+
+                    <div class="status-layout">
+                        <div class="status-panel">
+                            <div class="status-row">
+                                <span class="status-label">node</span>
+                                <span id="status-node" class="status-value is-online">online</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">archive</span>
+                                <span id="status-archive" class="status-value is-mounted">mounted</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">signal</span>
+                                <span id="status-signal" class="status-value is-stable">stable</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">uptime</span>
+                                <span id="status-uptime" class="status-value">12h 43m</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">cpu</span>
+                                <span id="status-cpu" class="status-value">--</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">ram</span>
+                                <span id="status-ram" class="status-value">--</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">disk</span>
+                                <span id="status-disk" class="status-value">--</span>
+                            </div>
+
+                            <div class="status-row">
+                                <span class="status-label">last update</span>
+                                <span id="status-last-update" class="status-value">2026-03-22 17:20</span>
+                            </div>
+                                                        
+                            <div class="status-row">
+                                <span class="status-label">server time</span>
+                                <span id="status-server-time" class="status-value">--</span>
+                            </div>
+
+                        </div>
+
+                        <div class="log-panel">
+                            <div class="log-panel__header">
+                                <div class="log-panel__title section-glitch" data-text="log stream">log stream</div>
+                            </div>
+
+                            <div id="log-stream" class="log-stream">
+                                <div class="log-entry">
+                                  <span class="log-time">15:42:11</span>
+                                  <span class="log-type">ACCESS</span>
+                                  <span class="log-ip">91.203.xx.xx</span>
+                                  <span class="log-path">/archive</span>
+                                  <span class="log-status">200</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="glitch-overlay" aria-hidden="true"></div>
+
+    <script src="js/theme.js"></script>
+    <script src="js/eye.js"></script>
+    <script src="js/status.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

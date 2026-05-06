@@ -1,0 +1,111 @@
+{
+  "node": "online",
+  "lastUpdate": "2026-03-24 12:53:10",
+  "summary": "Cold archive storing project snapshots, backups and legacy artifacts. Indexed files: 10.",
+  "projects": [
+    {
+      "id": "IRIS.Assistant.Publish_Beta_2026-03-24_12-48-33",
+      "title": "IRIS.Assistant.Publish_Beta_2026-03-24_12-48-33",
+      "version": "33",
+      "file": "/assets/archive/projects/IRIS.Assistant.Publish_Beta_2026-03-24_12-48-33.zip",
+      "sizeBytes": 116733550,
+      "updatedAt": "2026-03-24 12:47:53",
+      "notes": "project artifact: IRIS.Assistant.Publish_Beta_2026-03-24_12-48-33.zip",
+      "sha1": "a5bab0f1445f620d1d6acb269b27f395b4332ccb"
+    },
+    {
+      "id": "IRIS_service_2026-03-24_12-38-09",
+      "title": "IRIS_service_2026-03-24_12-38-09",
+      "version": "09",
+      "file": "/assets/archive/projects/IRIS_service_2026-03-24_12-38-09.zip",
+      "sizeBytes": 187226,
+      "updatedAt": "2026-03-24 12:37:12",
+      "notes": "project artifact: IRIS_service_2026-03-24_12-38-09.zip",
+      "sha1": "56967d0c53b9e744cc9ab48641f0dae56ada8332"
+    },
+    {
+      "id": "iris-0.1-alpha_2026-03-24_12-36-44",
+      "title": "iris-0.1-alpha_2026-03-24_12-36-44",
+      "version": "44",
+      "file": "/assets/archive/projects/iris-0.1-alpha_2026-03-24_12-36-44.jar",
+      "sizeBytes": 2291066,
+      "updatedAt": "2026-03-24 12:35:48",
+      "notes": "project artifact: iris-0.1-alpha_2026-03-24_12-36-44.jar",
+      "sha1": "51ca20c47ca9d3118f9df60f9c7a110a279072bf"
+    }
+  ],
+  "backups": [
+    {
+      "id": "IRIS.Assistant_Project_Backup_2026-03-24_12-49-50",
+      "title": "IRIS.Assistant_Project_Backup_2026-03-24_12-49-50",
+      "version": "50",
+      "file": "/assets/archive/backups/IRIS.Assistant_Project_Backup_2026-03-24_12-49-50.zip",
+      "sizeBytes": 327517678,
+      "updatedAt": "2026-03-24 12:49:42",
+      "notes": "backup artifact: IRIS.Assistant_Project_Backup_2026-03-24_12-49-50.zip",
+      "sha1": "bbe18bcf8526ff6638545ce7bd8541010364b753"
+    },
+    {
+      "id": "OldSchoolCore_Backup_2026-03-24_12-53-42",
+      "title": "OldSchoolCore_Backup_2026-03-24_12-53-42",
+      "version": "42",
+      "file": "/assets/archive/backups/OldSchoolCore_Backup_2026-03-24_12-53-42.zip",
+      "sizeBytes": 4292046,
+      "updatedAt": "2026-03-24 12:52:46",
+      "notes": "backup artifact: OldSchoolCore_Backup_2026-03-24_12-53-42.zip",
+      "sha1": "2477199fd71d86f00f2f45087f5884298e826a84"
+    },
+    {
+      "id": "OldSchoolGuilds_Backup_2026-03-24_12-53-54",
+      "title": "OldSchoolGuilds_Backup_2026-03-24_12-53-54",
+      "version": "54",
+      "file": "/assets/archive/backups/OldSchoolGuilds_Backup_2026-03-24_12-53-54.zip",
+      "sizeBytes": 1709781,
+      "updatedAt": "2026-03-24 12:52:58",
+      "notes": "backup artifact: OldSchoolGuilds_Backup_2026-03-24_12-53-54.zip",
+      "sha1": "d2364f9c99d6889a2179f2880902388790988d0e"
+    },
+    {
+      "id": "OldSchoolMiniGames_Backup_2026-03-24_12-54-06",
+      "title": "OldSchoolMiniGames_Backup_2026-03-24_12-54-06",
+      "version": "06",
+      "file": "/assets/archive/backups/OldSchoolMiniGames_Backup_2026-03-24_12-54-06.zip",
+      "sizeBytes": 2203748,
+      "updatedAt": "2026-03-24 12:53:10",
+      "notes": "backup artifact: OldSchoolMiniGames_Backup_2026-03-24_12-54-06.zip",
+      "sha1": "ae87985b8607702fa177a26fa3a94d0176406d3b"
+    }
+  ],
+  "legacy": [
+    {
+      "id": "ExtensionAlchemy_2026-03-24_09-59-19",
+      "title": "ExtensionAlchemy_2026-03-24_09-59-19",
+      "version": "19",
+      "file": "/assets/archive/legacy/ExtensionAlchemy_2026-03-24_09-59-19.zip",
+      "sizeBytes": 109223819,
+      "updatedAt": "2026-03-24 09:58:35",
+      "notes": "legacy artifact: ExtensionAlchemy_2026-03-24_09-59-19.zip",
+      "sha1": "d5ae2ce06f3db14225da5d26743bc769e99fa8bb"
+    },
+    {
+      "id": "FastFetchWallpaperWEB_2026-03-23_23-21-14",
+      "title": "FastFetchWallpaperWEB_2026-03-23_23-21-14",
+      "version": "14",
+      "file": "/assets/archive/legacy/FastFetchWallpaperWEB_2026-03-23_23-21-14.zip",
+      "sizeBytes": 103545162,
+      "updatedAt": "2026-03-23 23:20:31",
+      "notes": "legacy artifact: FastFetchWallpaperWEB_2026-03-23_23-21-14.zip",
+      "sha1": "d11e7e9eefa26ca9e7875657d735ae9cdf953029"
+    },
+    {
+      "id": "Project_Tree_Generator_2026-03-23_18-15-31",
+      "title": "Project_Tree_Generator_2026-03-23_18-15-31",
+      "version": "31",
+      "file": "/assets/archive/legacy/Project_Tree_Generator_2026-03-23_18-15-31.zip",
+      "sizeBytes": 78267194,
+      "updatedAt": "2026-03-23 18:14:51",
+      "notes": "legacy artifact: Project_Tree_Generator_2026-03-23_18-15-31.zip",
+      "sha1": "0da4efa0bc953ced85dbfc1987f5cb6e253f7004"
+    }
+  ]
+}

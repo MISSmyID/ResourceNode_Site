@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resource Archive Node // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="node-title">
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+
+                    <!-- HEADER -->
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">node access</div>
+                        <h1 id="node-title" class="section-heading__title section-glitch" data-text="Resource Archive Node">
+                            Resource Archive Node
+                        </h1>
+                        <p class="section-heading__sub">
+                            cold storage for project snapshots, backups and preserved legacy artifacts
+                        </p>
+                    </div>
+
+                    <!-- STATUS PANEL -->
+                    <div class="node-page__panel">
+                        <div class="node-page__row">
+                            <span class="node-page__label">status</span>
+                            <span id="archive-node-status" class="node-page__value is-online">online</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">projects</span>
+                            <span id="archive-project-count" class="node-page__value">0</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">backups</span>
+                            <span id="archive-backup-count" class="node-page__value">0</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">legacy builds</span>
+                            <span id="archive-legacy-count" class="node-page__value">0</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">last update</span>
+                            <span id="archive-last-update" class="node-page__value">--</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">summary</span>
+                            <span id="archive-summary" class="node-page__value">
+                                preserved artifacts and backups
+                            </span>
+                        </div>
+                        <div class="node-page__row">
+                            <span class="node-page__label">hint</span>
+                            <span id="archive-summary" class="node-page__value">
+                                Shift + Wheel -> horizontal scrolling :)
+                            </span>
+                        </div>
+                    </div>
+                    <!-- PROJECTS -->
+                    <section class="status-section">
+                        <div class="container">
+                            <div class="section-heading">
+                                <div class="section-heading__eyebrow">archive</div>
+                                <h2 class="section-heading__title section-glitch" data-text="projects">
+                                    projects
+                                </h2>
+                                <p class="section-heading__sub">
+                                    packaged snapshots and exported project states
+                                </p>
+                            </div>
+
+                            <div class="card-scroller">
+                                <div id="archive-projects-list" class="nodes-grid nodes-grid--scroll"></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- BACKUPS -->
+                    <section class="status-section">
+                        <div class="container">
+                            <div class="section-heading">
+                                <div class="section-heading__eyebrow">archive</div>
+                                <h2 class="section-heading__title section-glitch" data-text="backups">
+                                    backups
+                                </h2>
+                                <p class="section-heading__sub">
+                                    system backups and stored recovery points
+                                </p>
+                            </div>
+
+                            <div class="card-scroller">
+                                <div id="archive-backups-list" class="nodes-grid nodes-grid--scroll"></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- LEGACY -->
+                    <section class="status-section">
+                        <div class="container">
+                            <div class="section-heading">
+                                <div class="section-heading__eyebrow">archive</div>
+                                <h2 class="section-heading__title section-glitch" data-text="legacy builds">
+                                    legacy builds
+                                </h2>
+                                <p class="section-heading__sub">
+                                    deprecated versions and preserved experimental artifacts
+                                </p>
+                            </div>
+
+                            <div class="card-scroller">
+                                <div id="archive-legacy-list" class="nodes-grid nodes-grid--scroll"></div>
+                            </div>
+                    </section>
+
+                    <!-- ACTION -->
+                    <div class="node-page__actions">
+                        <a class="btn" href="../index.html">return to archive</a>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/archive.js"></script>
+    <script src="../js/app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            try {
+                sessionStorage.setItem('archive-auth', '1');
+            } catch (e) {}
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft Systems Node // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="node-title">
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">node access</div>
+                        <h1 id="node-title" class="section-heading__title section-glitch" data-text="Minecraft Systems Node">
+                            Minecraft Systems Node
+                        </h1>
+                        <p class="section-heading__sub">
+                            gameplay subsystem managing plugins, mechanics, resource packs and experimental server features
+                        </p>
+                    </div>
+
+                    <div class="node-page__panel">
+                        <div class="node-page__row">
+                            <span class="node-page__label">status</span>
+                            <span id="mc-node-status" class="node-page__value is-online">online</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">role</span>
+                            <span class="node-page__value">gameplay / plugins / builds / resource packs</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">packs indexed</span>
+                            <span id="mc-pack-count" class="node-page__value">0</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">builds indexed</span>
+                            <span id="mc-build-count" class="node-page__value">0</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">last update</span>
+                            <span id="mc-last-update" class="node-page__value">--</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">summary</span>
+                            <span id="mc-summary" class="node-page__value">
+                                Modular plugin ecosystem, minigames, server mechanics and visual experiments.
+                            </span>
+                        </div>
+                    </div>
+
+                    <section class="status-section" aria-labelledby="mc-packs-title">
+                        <div class="container">
+                            <div class="section-heading">
+                                <div class="section-heading__eyebrow">artifact archive</div>
+                                <h2 id="mc-packs-title" class="section-heading__title section-glitch" data-text="resource packs">
+                                    resource packs
+                                </h2>
+                                <p class="section-heading__sub">
+                                    downloadable packs indexed by this node
+                                </p>
+                            </div>
+
+                            <div class="card-scroller">
+                                <div id="mc-packs-list" class="nodes-grid nodes-grid--scroll">
+                                    <div class="node-card">
+                                        <h3 class="node-card__title">loading...</h3>
+                                        <p class="node-card__text">reading minecraft archive index</p>
+                                        <div class="node-card__meta">state: pending</div>
+                                    </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="status-section" aria-labelledby="mc-builds-title">
+                        <div class="container">
+                            <div class="section-heading">
+                                <div class="section-heading__eyebrow">artifact archive</div>
+                                <h2 id="mc-builds-title" class="section-heading__title section-glitch" data-text="plugin builds">
+                                    plugin builds
+                                </h2>
+                                <p class="section-heading__sub">
+                                    compiled plugin artifacts and release snapshots
+                                </p>
+                            </div>
+
+                            <div class="card-scroller">
+                                <div id="mc-builds-list" class="nodes-grid nodes-grid--scroll">
+                                    <div class="node-card">
+                                        <h3 class="node-card__title">loading...</h3>
+                                        <p class="node-card__text">reading minecraft archive index</p>
+                                        <div class="node-card__meta">state: pending</div>
+                                    </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <div class="node-page__actions">
+                        <a class="btn" href="../index.html">return to archive</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/minecraft.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

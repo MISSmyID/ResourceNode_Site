@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="eye-dock">
+        <div class="eye-wrapper">
+            <div class="eye-shape">
+                <svg class="eye-scene" viewBox="0 0 240 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <clipPath id="eyeClip">
+                            <path id="eyeClipShape" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                        </clipPath>
+                    </defs>
+                    <path id="eyeFill" class="eye-fill" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                    <g clip-path="url(#eyeClip)">
+                        <circle id="iris" class="iris-svg" cx="120" cy="65" r="30"></circle>
+                        <circle id="pupil" class="pupil-svg" cx="120" cy="65" r="14"></circle>
+                        <circle id="highlight" class="highlight-svg" cx="110" cy="55" r="5"></circle>
+                    </g>
+                    <path id="lidTop" class="lid-top" d="M0,65 Q120,155 240,65"></path>
+                    <path id="lidBottom" class="lid-bottom" d="M0,65 Q120,-25 240,65"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="lab-title">
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">experimental zone</div>
+                        <h1 id="lab-title" class="section-heading__title section-glitch" data-text="lab">
+                            lab
+                        </h1>
+                        <p class="section-heading__sub">
+                            experimental systems, concept work, unstable prototypes and active technical research
+                        </p>
+                    </div>
+
+                    <div class="node-page__panel">
+                        <div class="node-page__row">
+                            <div class="node-page__label">status</div>
+                            <div class="node-page__value">unstable / active / exploratory</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">contents</div>
+                            <div class="node-page__value">rough prototypes, test concepts, interface experiments, mechanics research and not-yet-promoted systems</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">purpose</div>
+                            <div class="node-page__value">incubation zone for ideas that are still forming and may later move into their own dedicated nodes</div>
+                        </div>
+                    </div>
+
+                    <div class="node-page__actions">
+                        <a class="btn" href="../index.html">return</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="glitch-overlay" aria-hidden="true"></div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/eye.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

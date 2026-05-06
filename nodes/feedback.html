@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="eye-dock">
+        <div class="eye-wrapper">
+            <div class="eye-shape">
+                <svg class="eye-scene" viewBox="0 0 240 130" preserveAspectRatio="none" aria-hidden="true">
+                    <defs>
+                        <clipPath id="eyeClip">
+                            <path id="eyeClipShape" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                        </clipPath>
+                    </defs>
+                    <path id="eyeFill" class="eye-fill" d="M0,65 Q120,-25 240,65 Q120,155 0,65 Z"></path>
+                    <g clip-path="url(#eyeClip)">
+                        <circle id="iris" class="iris-svg" cx="120" cy="65" r="30"></circle>
+                        <circle id="pupil" class="pupil-svg" cx="120" cy="65" r="14"></circle>
+                        <circle id="highlight" class="highlight-svg" cx="110" cy="55" r="5"></circle>
+                    </g>
+                    <path id="lidTop" class="lid-top" d="M0,65 Q120,155 240,65"></path>
+                    <path id="lidBottom" class="lid-bottom" d="M0,65 Q120,-25 240,65"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="feedback-title">
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">feedback route</div>
+                        <h1 id="feedback-title" class="section-heading__title section-glitch" data-text="feedback">
+                            feedback
+                        </h1>
+                        <p class="section-heading__sub">
+                            contact route for questions, feedback, collaboration and signal exchange
+                        </p>
+                    </div>
+
+                    <div class="node-page__panel">
+                        <div class="node-page__row">
+                            <div class="node-page__label">status</div>
+                            <div class="node-page__value">open for feedback and direct contact</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">topics</div>
+                            <div class="node-page__value">tools, site feedback, experiments, collaboration ideas, bug reports and general signal</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">route</div>
+                            <div class="node-page__value">add preferred contact links here later: telegram / github / email / discord</div>
+                        </div>
+                        <div class="node-page__row">
+                            <div class="node-page__label">notes</div>
+                            <div class="node-page__value">short, clear feedback is ideal. reports with context, screenshots or reproduction steps are especially useful.</div>
+                        </div>
+                    </div>
+                    <div id="commentSection">
+                        <div class="node-page__panel">
+                            <form id="commentForm" class="feedback-form">
+                                <h2 class="section-heading__title">Leave a Comment</h2>
+                                <div class="node-page__row">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Your Name" required />
+                                </div>
+
+                                <div class="node-page__row">
+                                    <label for="comment">Your Comment</label>
+                                    <textarea id="comment" name="message" placeholder="Enter your comment here..." required></textarea>
+                                </div>
+
+                                <div class="node-page__actions">
+                                    <a href="#" id="submitComment" class="btn">Post Comment</a>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="feedback-response" id="feedbackResponse"></div>
+                    </div>
+                    <div class="node-page__actions">
+                        <a class="btn" href="../index.html">return</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="glitch-overlay" aria-hidden="true"></div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/eye.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/feedback.js"></script>
+</body>
+</html>

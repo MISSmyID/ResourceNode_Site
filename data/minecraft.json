@@ -1,0 +1,72 @@
+{
+  "node": "online",
+  "lastUpdate": "2026-03-29 18:55:51",
+  "summary": "Minecraft node serving resource packs and plugin builds. Indexed artifacts: 6.",
+  "resourcepacks": [
+    {
+      "id": "OldSchool_Mini-games_resourcepack_2026-03-23_14-53-22",
+      "title": "OldSchool_Mini-games_resourcepack_2026-03-23_14-53-22",
+      "version": "22",
+      "file": "/assets/minecraft/resourcepacks/OldSchool_Mini-games_resourcepack_2026-03-23_14-53-22.zip",
+      "sizeBytes": 31653,
+      "updatedAt": "2026-03-23 14:52:33",
+      "notes": "resource pack artifact: OldSchool_Mini-games_resourcepack_2026-03-23_14-53-22.zip",
+      "sha1": "bdb3155e398a352de4027a3ed66433a651f30ff8"
+    },
+    {
+      "id": "OldSchool_Mini-games_resourcepack_2026-03-29_18-52-32",
+      "title": "OldSchool_Mini-games_resourcepack_2026-03-29_18-52-32",
+      "version": "32",
+      "file": "/assets/minecraft/resourcepacks/OldSchool_Mini-games_resourcepack_2026-03-29_18-52-32.zip",
+      "sizeBytes": 39847,
+      "updatedAt": "2026-03-29 18:52:25",
+      "notes": "resource pack artifact: OldSchool_Mini-games_resourcepack_2026-03-29_18-52-32.zip",
+      "sha1": "96a1fd2f6e24d45241b656a86bc200ca6bc2f542"
+    },
+    {
+      "id": "res_2026-03-29_18-55-57",
+      "title": "res_2026-03-29_18-55-57",
+      "version": "57",
+      "file": "/assets/minecraft/resourcepacks/res_2026-03-29_18-55-57.zip",
+      "sizeBytes": 37717,
+      "updatedAt": "2026-03-29 18:55:50",
+      "notes": "resource pack artifact: res_2026-03-29_18-55-57.zip",
+      "sha1": "0ef395cdb6e4dae0b098fcd44fad99f6eb91c8b1"
+    }
+  ],
+  "plugins": [
+    {
+      "id": "OldSchoolCore-1.2.0_2026-03-24_12-33-30",
+      "title": "OldSchoolCore-1.2.0_2026-03-24_12-33-30",
+      "version": "30",
+      "stage": "unknown",
+      "file": "/assets/minecraft/plugins/OldSchoolCore-1.2.0_2026-03-24_12-33-30.jar",
+      "sizeBytes": 1332444,
+      "updatedAt": "2026-03-24 12:32:33",
+      "notes": "plugin build artifact: OldSchoolCore-1.2.0_2026-03-24_12-33-30.jar",
+      "sha1": "96c20306de1b242c70a1bbe52102cefdae3553e8"
+    },
+    {
+      "id": "oldschoolguilds-2.0.0-Release_2026-03-23_23-30-06",
+      "title": "oldschoolguilds-2.0.0-Release_2026-03-23_23-30-06",
+      "version": "06",
+      "stage": "release",
+      "file": "/assets/minecraft/plugins/oldschoolguilds-2.0.0-Release_2026-03-23_23-30-06.jar",
+      "sizeBytes": 299096,
+      "updatedAt": "2026-03-23 23:29:12",
+      "notes": "plugin build artifact: oldschoolguilds-2.0.0-Release_2026-03-23_23-30-06.jar",
+      "sha1": "c3d4962423403e013fb1a05824fb72dc673fa2fa"
+    },
+    {
+      "id": "oldschoolminigames-0.1-alpha_2026-03-24_12-34-59",
+      "title": "oldschoolminigames-0.1-alpha_2026-03-24_12-34-59",
+      "version": "59",
+      "stage": "alpha",
+      "file": "/assets/minecraft/plugins/oldschoolminigames-0.1-alpha_2026-03-24_12-34-59.jar",
+      "sizeBytes": 506464,
+      "updatedAt": "2026-03-24 12:34:02",
+      "notes": "plugin build artifact: oldschoolminigames-0.1-alpha_2026-03-24_12-34-59.jar",
+      "sha1": "a63dd0aed3747a5ac810f9e0afbd4b5c26d39e15"
+    }
+  ]
+}

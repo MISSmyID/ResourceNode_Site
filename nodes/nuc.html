@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUC Node // MIMISSID</title>
+
+    <link rel="stylesheet" href="../css/themes.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+    <div class="boot-line"></div>
+    <div class="flash" id="flash"></div>
+
+    <div class="theme-switcher">
+        <button data-theme="theme-mint">M</button>
+        <button data-theme="theme-night">N</button>
+        <button data-theme="theme-amber">A</button>
+        <button data-theme="theme-alert">!</button>
+        <button data-theme="theme-purple">P</button>
+        <button data-theme="theme-monokai">K</button>
+        <button data-theme="theme-dracula">D</button>
+    </div>
+
+    <div class="page-shell">
+        <main class="page-main">
+            <section class="node-page" aria-labelledby="node-title">
+                <div class="node-page__crt"></div>
+
+                <div class="container node-page__container">
+                    <div class="section-heading">
+                        <div class="section-heading__eyebrow">node access</div>
+                        <h1 id="node-title" class="section-heading__title section-glitch" data-text="NUC Node">
+                            NUC Node
+                        </h1>
+                        <p class="section-heading__sub">
+                            primary execution node responsible for hosting, archive access and system operations
+                        </p>
+
+                    </div>
+                    <!-- NETWORK MAP -->
+                    <div class="node-network">
+                        <div class="node-network__title">network map</div>
+
+                        <div class="node-network__body">
+                            <div class="node-network__flow">
+                                <div class="node-network__route">
+                                    <span class="node-network__node node-network__node--main">MAIN</span>
+                                    <span class="node-network__arrow node-network__arrow--pulse">──────►</span>
+                                    <span class="node-network__node node-network__node--current">NUC</span>
+                                </div>
+
+                                <div class="node-network__branches">
+                                    <div class="node-network__branch">
+                                        <span class="node-network__branch-prefix">├──►</span>
+                                        <span class="node-network__node">ARCHIVE</span>
+                                    </div>
+
+                                    <div class="node-network__branch">
+                                        <span class="node-network__branch-prefix">├──►</span>
+                                        <span class="node-network__node node-network__node--dim">IRIS</span>
+                                    </div>
+
+                                    <div class="node-network__branch">
+                                        <span class="node-network__branch-prefix">└──►</span>
+                                        <span class="node-network__node node-network__node--dim">MINECRAFT</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="node-network__meta">
+                                <div class="node-network__meta-item">uplink: stable</div>
+                                <div class="node-network__meta-item">services: 3</div>
+                                <div class="node-network__meta-item">archive route: active</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="node-page__panel">
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">status</span>
+                            <span class="node-page__value is-online">online</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">role</span>
+                            <span class="node-page__value">server / archive / services</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">summary</span>
+                            <span class="node-page__value">
+                                Intel NUC based system used as a compact home infrastructure node for experiments and hosting.
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- HARDWARE -->
+                    <div class="node-page__panel">
+                        <div class="section-heading__eyebrow">hardware</div>
+                        <div class="node-page__row">
+                            <span class="node-page__label">cpu</span>
+                            <span class="node-page__value">Intel i3-4010U</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">ram</span>
+                            <span class="node-page__value">2GB (planned upgrade)</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">storage</span>
+                            <span class="node-page__value">SATA / mSATA</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">network</span>
+                            <span class="node-page__value">LAN + Wi-Fi</span>
+                        </div>
+                    </div>
+
+                    <!-- LIVE -->
+                    <div class="node-page__panel">
+                        <div class="section-heading__eyebrow">live state</div>
+                        <div class="node-page__row">
+                            <span class="node-page__label">last activity</span>
+                            <span class="node-page__value">idle</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">services</span>
+                            <span class="node-page__value">nginx / authelia / api</span>
+                        </div>
+
+                        <div class="node-page__row">
+                            <span class="node-page__label">mode</span>
+                            <span class="node-page__value">standby</span>
+                        </div>
+                    </div>
+
+                    <div class="node-page__actions">
+                        <a class="btn" href="../index.html">return to archive</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../js/theme.js"></script>
+    <script src="../js/archive.js"></script>
+    <script src="../js/eye.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

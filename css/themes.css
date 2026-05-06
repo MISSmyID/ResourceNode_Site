@@ -1,0 +1,376 @@
+:root {
+    --bg: #010403;
+    --bg-center: #02100c;
+
+    --accent: #3be8b0;
+    --accent-strong: #52f0bd;
+    --text-main: #2fd6a0;
+    --text-dim: #1f8f6d;
+    --text-soft: #2a8f6a;
+
+    --scanline: rgba(59,232,176,0.02);
+    --noise-opacity: 0.035;
+    --boot-line-glow: rgba(59,232,176,0.20);
+
+    --iris-glow-a: rgba(59,232,176,0.22);
+    --iris-glow-b: rgba(59,232,176,0.10);
+
+    --button-text-hover: #02110d;
+
+    --glitch-a: #29c89a;
+    --glitch-b: #67dbc4;
+
+    --eye-stroke: rgba(59,232,176,0.88);
+    --eye-fill: rgba(0,0,0,0.88);
+    --iris-fill: #2fd6a0;
+    --pupil-fill: #03150f;
+    --highlight-fill: rgba(255,255,255,0.88);
+
+    --glow-soft-a: rgba(59,232,176,0.10);
+    --glow-soft-b: rgba(59,232,176,0.05);
+
+    --glow-line-a: rgba(59,232,176,0.22);
+    --glow-line-b: rgba(59,232,176,0.08);
+
+    --glow-focus-a: rgba(59,232,176,0.34);
+    --glow-focus-b: rgba(59,232,176,0.14);
+
+    --glow-active-a: rgba(82,240,189,0.48);
+    --glow-active-b: rgba(82,240,189,0.20);
+
+    --title-glow: rgba(59,232,176,0.22);
+    --button-glow: rgba(59,232,176,0.22);
+
+    --eye-width: 240px;
+    --eye-height: 130px;
+
+    --title-size: 30px;
+    --sub-size: 14px;
+    --meta-size: 13px;
+    --button-size: 15px;
+
+    --btn-pad-y: 14px;
+    --btn-pad-x: 30px;
+
+    --boot-flash: rgba(59,232,176,0.12);
+
+    --card-bg: rgba(0, 0, 0, 0.16);
+    --card-bg-hover: rgba(0, 0, 0, 0.22);
+
+    --card-border: rgba(59, 232, 176, 0.22);
+    --card-border-hover: rgba(59, 232, 176, 0.55);
+
+    --card-glow: rgba(59, 232, 176, 0.08);
+    --card-glow-hover: rgba(59, 232, 176, 0.16);
+
+    --card-inset-glow: rgba(59, 232, 176, 0.02);
+    --card-inset-glow-hover: rgba(59, 232, 176, 0.04);
+
+    --flash-color: rgba(0, 255, 200, 0.16);
+}
+
+body.theme-night {
+    --bg: #04080b;
+    --bg-center: #0a1116;
+
+    --accent: #36d1c4;
+    --accent-strong: #5be7dc;
+    --text-main: #2bb8ae;
+    --text-dim: #1b7c77;
+    --text-soft: #2a8f6a;
+
+    --scanline: rgba(54,209,196,0.018);
+
+    --eye-stroke: rgba(54,209,196,0.84);
+    --eye-fill: rgba(2,8,10,0.9);
+    --iris-fill: #2fc7bc;
+    --pupil-fill: #031217;
+
+    --glow-soft-a: rgba(54,209,196,0.08);
+    --glow-soft-b: rgba(54,209,196,0.04);
+    --glow-line-a: rgba(54,209,196,0.18);
+    --glow-line-b: rgba(54,209,196,0.07);
+    --glow-focus-a: rgba(54,209,196,0.28);
+    --glow-focus-b: rgba(54,209,196,0.11);
+    --glow-active-a: rgba(91,231,220,0.40);
+    --glow-active-b: rgba(91,231,220,0.16);
+
+    --title-glow: rgba(54,209,196,0.18);
+    --button-glow: rgba(54,209,196,0.18);
+    --boot-line-glow: rgba(54,209,196,0.16);
+
+    --iris-glow-a: rgba(54,209,196,0.18);
+    --iris-glow-b: rgba(54,209,196,0.08);
+
+    --button-text-hover: #031116;
+    --glitch-a: #3ccfcf;
+    --glitch-b: #7ce9ff;
+
+    --card-bg: rgba(4, 10, 14, 0.22);
+    --card-bg-hover: rgba(6, 14, 18, 0.30);
+
+    --card-border: rgba(54, 209, 196, 0.20);
+    --card-border-hover: rgba(91, 231, 220, 0.50);
+
+    --card-glow: rgba(54, 209, 196, 0.07);
+    --card-glow-hover: rgba(91, 231, 220, 0.14);
+
+    --card-inset-glow: rgba(54, 209, 196, 0.02);
+    --card-inset-glow-hover: rgba(91, 231, 220, 0.04);
+    --flash-color: rgba(120, 170, 255, 0.16);
+}
+
+body.theme-amber {
+    --bg: #0b0804;
+    --bg-center: #151006;
+
+    --accent: #d8b36a;
+    --accent-strong: #e8c985;
+    --text-main: #caa45f;
+    --text-dim: #876b3b;
+    --text-soft: #a67c3d;
+
+    --scanline: rgba(216,179,106,0.018);
+
+    --eye-stroke: rgba(216,179,106,0.86);
+    --eye-fill: rgba(10,8,4,0.9);
+    --iris-fill: #cfa35c;
+    --pupil-fill: #1a1206;
+
+    --glow-soft-a: rgba(216,179,106,0.08);
+    --glow-soft-b: rgba(216,179,106,0.04);
+    --glow-line-a: rgba(216,179,106,0.18);
+    --glow-line-b: rgba(216,179,106,0.07);
+    --glow-focus-a: rgba(216,179,106,0.28);
+    --glow-focus-b: rgba(216,179,106,0.11);
+    --glow-active-a: rgba(232,201,133,0.42);
+    --glow-active-b: rgba(232,201,133,0.17);
+
+    --title-glow: rgba(216,179,106,0.18);
+    --button-glow: rgba(216,179,106,0.18);
+    --boot-line-glow: rgba(216,179,106,0.16);
+
+    --iris-glow-a: rgba(216,179,106,0.18);
+    --iris-glow-b: rgba(216,179,106,0.08);
+
+    --button-text-hover: #171004;
+    --glitch-a: #c79545;
+    --glitch-b: #f0cb85;
+
+    --card-bg: rgba(20, 14, 6, 0.24);
+    --card-bg-hover: rgba(28, 20, 10, 0.34);
+
+    --card-border: rgba(216, 179, 106, 0.22);
+    --card-border-hover: rgba(232, 201, 133, 0.52);
+
+    --card-glow: rgba(216, 179, 106, 0.08);
+    --card-glow-hover: rgba(232, 201, 133, 0.16);
+
+    --card-inset-glow: rgba(216, 179, 106, 0.02);
+    --card-inset-glow-hover: rgba(232, 201, 133, 0.04);
+    --flash-color: rgba(255, 180, 60, 0.16);
+}
+
+body.theme-alert {
+    --bg: #090304;
+    --bg-center: #140507;
+
+    --accent: #ff5e72;
+    --accent-strong: #ff8a98;
+    --text-main: #e85869;
+    --text-dim: #9a3946;
+    --text-soft: #b84a58;
+
+    --scanline: rgba(255,94,114,0.02);
+
+    --eye-stroke: rgba(255,94,114,0.88);
+    --eye-fill: rgba(8,2,3,0.9);
+    --iris-fill: #ff6678;
+    --pupil-fill: #1a0508;
+
+    --glow-soft-a: rgba(255,94,114,0.10);
+    --glow-soft-b: rgba(255,94,114,0.05);
+    --glow-line-a: rgba(255,94,114,0.22);
+    --glow-line-b: rgba(255,94,114,0.08);
+    --glow-focus-a: rgba(255,94,114,0.34);
+    --glow-focus-b: rgba(255,94,114,0.14);
+    --glow-active-a: rgba(255,138,152,0.48);
+    --glow-active-b: rgba(255,138,152,0.20);
+
+    --title-glow: rgba(255,94,114,0.22);
+    --button-glow: rgba(255,94,114,0.22);
+    --boot-line-glow: rgba(255,94,114,0.20);
+
+    --iris-glow-a: rgba(255,94,114,0.22);
+    --iris-glow-b: rgba(255,94,114,0.10);
+
+    --button-text-hover: #180406;
+    --glitch-a: #ff6e7a;
+    --glitch-b: #ffb0b8;
+
+    --card-bg: rgba(20, 6, 8, 0.24);
+    --card-bg-hover: rgba(28, 8, 12, 0.34);
+
+    --card-border: rgba(255, 94, 114, 0.24);
+    --card-border-hover: rgba(255, 138, 152, 0.55);
+
+    --card-glow: rgba(255, 94, 114, 0.09);
+    --card-glow-hover: rgba(255, 138, 152, 0.17);
+
+    --card-inset-glow: rgba(255, 94, 114, 0.025);
+    --card-inset-glow-hover: rgba(255, 138, 152, 0.05);
+    --flash-color: rgba(255, 70, 70, 0.14);
+}
+
+body.theme-purple {
+    --bg: #282c34;
+    --bg-center: #21252b;
+
+    --accent: #61afef;
+    --accent-strong: #c678dd;
+    --text-main: #abb2bf;
+    --text-dim: #7f848e;
+    --text-soft: #5c6370;
+
+    --scanline: rgba(97,175,239,0.018);
+
+    --eye-stroke: rgba(97,175,239,0.86);
+    --eye-fill: rgba(40,44,52,0.9);
+    --iris-fill: #61afef;
+    --pupil-fill: #212529;
+
+    --glow-soft-a: rgba(97,175,239,0.08);
+    --glow-soft-b: rgba(97,175,239,0.04);
+    --glow-line-a: rgba(97,175,239,0.18);
+    --glow-line-b: rgba(97,175,239,0.07);
+    --glow-focus-a: rgba(97,175,239,0.28);
+    --glow-focus-b: rgba(97,175,239,0.11);
+    --glow-active-a: rgba(198,120,221,0.42);
+    --glow-active-b: rgba(198,120,221,0.17);
+
+    --title-glow: rgba(97,175,239,0.18);
+    --button-glow: rgba(97,175,239,0.18);
+    --boot-line-glow: rgba(97,175,239,0.16);
+
+    --iris-glow-a: rgba(97,175,239,0.18);
+    --iris-glow-b: rgba(97,175,239,0.08);
+
+    --button-text-hover: #22262c;
+    --glitch-a: #98c379;
+    --glitch-b: #61afef;
+
+    --card-bg: rgba(40, 44, 52, 0.24);
+    --card-bg-hover: rgba(48, 52, 62, 0.34);
+
+    --card-border: rgba(97, 175, 239, 0.22);
+    --card-border-hover: rgba(198, 120, 221, 0.52);
+
+    --card-glow: rgba(97, 175, 239, 0.08);
+    --card-glow-hover: rgba(198, 120, 221, 0.16);
+
+    --card-inset-glow: rgba(97, 175, 239, 0.02);
+    --card-inset-glow-hover: rgba(198, 120, 221, 0.04);
+    --flash-color: rgba(97, 175, 239, 0.16);
+}
+
+body.theme-monokai {
+    --bg: #272822;
+    --bg-center: #3e3d32;
+
+    --accent: #fd971f;
+    --accent-strong: #ffd866;
+    --text-main: #f8f8f2;
+    --text-dim: #75715e;
+    --text-soft: #a59f85;
+
+    --scanline: rgba(253,151,31,0.018);
+
+    --eye-stroke: rgba(253,151,31,0.86);
+    --eye-fill: rgba(39,40,34,0.9);
+    --iris-fill: #fd971f;
+    --pupil-fill: #49483e;
+
+    --glow-soft-a: rgba(253,151,31,0.08);
+    --glow-soft-b: rgba(253,151,31,0.04);
+    --glow-line-a: rgba(253,151,31,0.18);
+    --glow-line-b: rgba(253,151,31,0.07);
+    --glow-focus-a: rgba(253,151,31,0.28);
+    --glow-focus-b: rgba(253,151,31,0.11);
+    --glow-active-a: rgba(255,216,102,0.42);
+    --glow-active-b: rgba(255,216,102,0.17);
+
+    --title-glow: rgba(253,151,31,0.18);
+    --button-glow: rgba(253,151,31,0.18);
+    --boot-line-glow: rgba(253,151,31,0.16);
+
+    --iris-glow-a: rgba(253,151,31,0.18);
+    --iris-glow-b: rgba(253,151,31,0.08);
+
+    --button-text-hover: #3e3d32;
+    --glitch-a: #e6b800;
+    --glitch-b: #ffd866;
+
+    --card-bg: rgba(62, 61, 50, 0.24);
+    --card-bg-hover: rgba(78, 77, 64, 0.34);
+
+    --card-border: rgba(253, 151, 31, 0.22);
+    --card-border-hover: rgba(255, 216, 102, 0.52);
+
+    --card-glow: rgba(253, 151, 31, 0.08);
+    --card-glow-hover: rgba(255, 216, 102, 0.16);
+
+    --card-inset-glow: rgba(253, 151, 31, 0.02);
+    --card-inset-glow-hover: rgba(255, 216, 102, 0.04);
+    --flash-color: rgba(255, 200, 60, 0.16);
+}
+
+body.theme-dracula {
+    --bg: #282a36;
+    --bg-center: #21222a;
+
+    --accent: #ff79c6;
+    --accent-strong: #bd93f9;
+    --text-main: #f8f8f2;
+    --text-dim: #6272a4;
+    --text-soft: #8be9fd;
+
+    --scanline: rgba(255,121,198,0.02);
+
+    --eye-stroke: rgba(255,121,198,0.86);
+    --eye-fill: rgba(22,25,42,0.9);
+    --iris-fill: #8be9fd;
+    --pupil-fill: #181a25;
+
+    --glow-soft-a: rgba(255,121,198,0.08);
+    --glow-soft-b: rgba(139,233,253,0.04);
+    --glow-line-a: rgba(189,147,249,0.18);
+    --glow-line-b: rgba(139,233,253,0.07);
+    --glow-focus-a: rgba(255,121,198,0.28);
+    --glow-focus-b: rgba(139,233,253,0.11);
+    --glow-active-a: rgba(255,121,198,0.42);
+    --glow-active-b: rgba(189,147,249,0.17);
+
+    --title-glow: rgba(255,121,198,0.18);
+    --button-glow: rgba(189,147,249,0.18);
+    --boot-line-glow: rgba(255,121,198,0.16);
+
+    --iris-glow-a: rgba(139,233,253,0.18);
+    --iris-glow-b: rgba(189,147,249,0.08);
+
+    --button-text-hover: #1f1828;
+    --glitch-a: #ff79c6;
+    --glitch-b: #8be9fd;
+
+    --card-bg: rgba(40, 42, 58, 0.24);
+    --card-bg-hover: rgba(48, 50, 68, 0.34);
+
+    --card-border: rgba(255, 121, 198, 0.22);
+    --card-border-hover: rgba(189, 147, 249, 0.52);
+
+    --card-glow: rgba(255, 121, 198, 0.08);
+    --card-glow-hover: rgba(189, 147, 249, 0.16);
+
+    --card-inset-glow: rgba(255, 121, 198, 0.02);
+    --card-inset-glow-hover: rgba(189, 147, 249, 0.04);
+    --flash-color: rgba(255, 121, 198, 0.14);
+}

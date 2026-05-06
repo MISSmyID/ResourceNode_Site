@@ -1,0 +1,27 @@
+{
+  "node": "online",
+  "archive": "unavailable",
+  "signal": "stable",
+  "uptime": "2 weeks, 4 days, 10 hours, 31 minutes",
+  "uptimeSeconds": 1593076,
+  "lastUpdate": "2026-05-06 22:42:01",
+  "serverTime": "2026-05-06 22:42:01",
+
+  "metrics": {
+    "cpu": {
+      "percent": 1.3
+    },
+    "memory": {
+      "usedPercent": 8.3,
+      "usedBytes": 681033728,
+      "totalBytes": 8222568448,
+      "availableBytes": 7541534720
+    },
+    "disk": {
+      "usedPercent": 1,
+      "usedBytes": 5352087552,
+      "totalBytes": 940959485952,
+      "availableBytes": 887733772288
+    }
+  }
+}
